@@ -1,0 +1,39 @@
+.not-found {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  text-align: center;
+  padding: var(--space-2xl);
+  background-color: var(--color-surface);
+
+  &__icon {
+    font-size: 80px;
+    width: 80px;
+    height: 80px;
+    color: color-mix(in srgb, var(--color-on-surface) 30%, transparent);
+  }
+
+  &__code {
+    margin: 0;
+    font-size: 6rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--color-primary);
+  }
+
+  &__title {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--color-on-surface);
+  }
+
+  &__message {
+    margin: 0;
+    color: color-mix(in srgb, var(--color-on-surface) 60%, transparent);
+    max-width: 360px;
+  }
+}
