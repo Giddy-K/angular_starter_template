@@ -1,0 +1,21 @@
+.layout-container {
+  height: 100vh;
+}
+
+.layout-sidenav {
+  width: 260px;
+  border-right: 1px solid color-mix(in srgb, var(--color-on-surface) 12%, transparent);
+}
+
+.layout-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.layout-main {
+  flex: 1;
+  overflow-y: auto;
+  background-color: var(--color-surface);
+  position: relative;
+}
