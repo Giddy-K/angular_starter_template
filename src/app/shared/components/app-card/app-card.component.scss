@@ -1,0 +1,18 @@
+.app-card {
+  border-radius: var(--radius-md);
+
+  &--flat {
+    box-shadow: none;
+    border: 1px solid color-mix(in srgb, var(--color-on-surface) 12%, transparent);
+  }
+
+  &--interactive {
+    cursor: pointer;
+    transition: box-shadow 0.2s, transform 0.2s;
+
+    &:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-2px);
+    }
+  }
+}
