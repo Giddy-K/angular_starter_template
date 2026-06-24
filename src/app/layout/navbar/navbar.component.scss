@@ -1,0 +1,31 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: var(--shadow-sm);
+
+  &__title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-left: var(--space-sm);
+  }
+
+  &__spacer {
+    flex: 1;
+  }
+}
+
+.user-menu-header {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-sm) var(--space-md);
+
+  .user-name {
+    font-weight: 500;
+  }
+
+  .user-email {
+    font-size: 0.75rem;
+    opacity: 0.7;
+  }
+}
