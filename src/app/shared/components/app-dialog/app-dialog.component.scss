@@ -1,0 +1,21 @@
+.app-dialog {
+  min-width: 360px;
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-md) var(--space-md) 0;
+  }
+
+  &__content {
+    padding: var(--space-md);
+    max-height: 60vh;
+    overflow-y: auto;
+  }
+
+  &__actions {
+    padding: var(--space-sm) var(--space-md);
+    gap: var(--space-sm);
+  }
+}
