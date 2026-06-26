@@ -1,0 +1,80 @@
+@use '@angular/material' as mat;
+
+// Import partials
+@use 'variables';
+@use 'reset';
+@use 'typography';
+@use 'mixins';
+
+// Define Angular Material theme
+$app-theme: mat.define-theme((
+  color: (
+    theme-type: light,
+    primary: mat.$azure-palette,
+    tertiary: mat.$blue-palette,
+  ),
+  typography: (
+    brand-family: 'Roboto',
+    bold-weight: 600,
+  ),
+  density: (
+    scale: 0,
+  ),
+));
+
+// Apply light theme to :root
+:root {
+  @include mat.all-component-themes($app-theme);
+}
+
+// Dark theme override
+[data-theme='dark'] {
+  $app-dark-theme: mat.define-theme((
+    color: (
+      theme-type: dark,
+      primary: mat.$azure-palette,
+      tertiary: mat.$blue-palette,
+    ),
+    typography: (
+      brand-family: 'Roboto',
+    ),
+    density: (
+      scale: 0,
+    ),
+  ));
+
+  @include mat.all-component-colors($app-dark-theme);
+}
+
+// Global utility classes
+.full-width {
+  width: 100%;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.gap-sm {
+  gap: var(--space-sm);
+}
+
+.gap-md {
+  gap: var(--space-md);
+}
+
+.mt-auto {
+  margin-top: auto;
+}
